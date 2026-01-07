@@ -1,0 +1,6 @@
+# IDE/editor settings
+.vscode/
+
+# Build outputs
+*.exe
+
